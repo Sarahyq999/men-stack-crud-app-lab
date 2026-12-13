@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Coffee</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/">Coffee Diary</a>
+        <a href="/coffees">My Collection</a>
+        <a href="/coffees/new">Add Coffee</a>
+    </nav>
+
+    <main>
+        <h1>Edit Coffee</h1>
+
+        <form action="/coffees/<%= coffee._id %>?_method=PUT"
+            method="POST">
+
+            <label>Coffee Name</label>
+            <input type="text" name="name"
+                value="<%= coffee.name %>" required>
+
+            <label>Cafe Name</label>
+            <input type="text" name="cafe"
+                value="<%= coffee.cafe %>" required>
+
+            <label>Description</label>
+            <textarea name="description"><%= coffee.description %></textarea>
+
+            <label>Price (BHD)</label>
+            <input type="number" name="price"
+                value="<%= coffee.price %>"
+                step="0.001" min="0" required>
+
+            <label>Rating (1-5)</label>
+            <input type="number" name="rating"
+                value="<%= coffee.rating %>"
+                min="1" max="5" required>
+
+            <button type="submit">Update Coffee</button>
+        </form>
+    </main>
+</body>
+</html>

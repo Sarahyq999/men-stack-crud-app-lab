@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600&family=Montserrat:wght@400;500&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5ede1;
+    color: #541321;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.home-page {
+    background: linear-gradient(
+        rgba(40, 0, 10, 0.35),
+        rgba(40, 0, 10, 0.75)
+    ), url('/cafe.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    color: #f5ede1;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 22px 8%;
+    background: #541321;
+}
+
+.home-page nav {
+    background: rgba(65, 8, 20, 0.65);
+}
+
+nav a {
+    color: #f5ede1;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:first-child {
+    margin-right: auto;
+    font-family: 'Cormorant', serif;
+    font-size: 32px;
+}
+
+.hero {
+    min-height: 88vh;
+    max-width: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 50px;
+    position: relative;
+    padding: 40px 8% 170px;
+    overflow: hidden;
+}
+
+.featured {
+    width: 290px;
+    padding: 25px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #b99b6e, #8e7048);
+    color: #fff5df;
+    box-shadow: 0 15px 40px #0005;
+}
+
+.edition {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.featured img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.featured h2 {
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.featured p {
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.featured .btn {
+    display: block;
+    text-align: center;
+    background: transparent;
+    border: 1px solid #fff5df;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: clamp(45px, 5vw, 85px);
+    line-height: 0.95;
+    margin: 0;
+    font-weight: 400;
+}
+
+.hero-content p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 25px 0;
+}
+
+.brand-name {
+    position: absolute;
+    bottom: 0;
+    right: 5%;
+    font-family: 'Cormorant', serif;
+    font-size: clamp(60px, 12vw, 180px);
+    letter-spacing: -5px;
+    line-height: 0.9;
+    white-space: nowrap;
+}
+
+h1, h2 {
+    font-family: 'Cormorant', serif;
+    font-weight: 500;
+}
+
+h1 {
+    font-size: 55px;
+}
+
+.btn, button, .outline-btn {
+    display: inline-block;
+    background: #781e32;
+    color: #fff5df;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    padding: 13px 24px;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.outline-btn {
+    background: transparent;
+    border-color: #fff5df;
+}
+
+.btn:hover, button:hover, .outline-btn:hover {
+    opacity: 0.8;
+    transform: translateY(-3px);
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+.collection {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.coffee-card, .details {
+    background: #fffaf2;
+    border: 1px solid #c6aa82;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.coffee-card h2 {
+    font-size: 35px;
+}
+
+a {
+    color: #781e32;
+}
+
+form, .details {
+    max-width: 600px;
+    margin: 25px auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 35px;
+    background: #fffaf2;
+    border-radius: 20px;
+    border: 1px solid #c6aa82;
+}
+
+label {
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #c6aa82;
+    border-radius: 8px;
+    background: #f5ede1;
+    font-family: inherit;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+.delete-form {
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+@media (max-width: 750px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-bottom: 100px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .brand-name {
+        font-size: 13vw;
+        letter-spacing: -2px;
+    }
+}

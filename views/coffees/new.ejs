@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Coffee</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/">Coffee Diary</a>
+        <a href="/coffees">My Collection</a>
+        <a href="/coffees/new">Add Coffee</a>
+    </nav>
+
+    <main>
+        <h1>Add a New Coffee</h1>
+
+        <form action="/coffees" method="POST">
+            <label>Coffee Name</label>
+            <input type="text" name="name" required>
+
+            <label>Cafe Name</label>
+            <input type="text" name="cafe" required>
+
+            <label>Description</label>
+            <textarea name="description"></textarea>
+
+            <label>Price (BHD)</label>
+            <input type="number" name="price"
+                step="0.001" min="0" required>
+
+            <label>Rating (1-5)</label>
+            <input type="number" name="rating"
+                min="1" max="5" required>
+
+            <button type="submit">Save Coffee</button>
+        </form>
+    </main>
+</body>
+</html>

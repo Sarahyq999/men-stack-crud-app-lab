@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Coffee Collection</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/">Coffee Diary</a>
+        <a href="/coffees">My Collection</a>
+        <a href="/coffees/new">Add Coffee</a>
+    </nav>
+
+    <main>
+        <h1>My Coffee Collection</h1>
+        <a class="btn" href="/coffees/new">+ Add Coffee</a>
+
+        <% if (coffees.length === 0) { %>
+            <p>Your coffee diary is empty.</p>
+        <% } %>
+
+        <div class="collection">
+            <% coffees.forEach(coffee => { %>
+                <div class="coffee-card">
+                    <h2><%= coffee.name %></h2>
+                    <p><%= coffee.cafe %></p>
+                    <p><%= coffee.price %> BHD</p>
+                    <p>Rating: <%= coffee.rating %>/5</p>
+                    <a href="/coffees/<%= coffee._id %>">
+                        View Details
+                    </a>
+                </div>
+            <% }) %>
+        </div>
+    </main>
+</body>
+</html>

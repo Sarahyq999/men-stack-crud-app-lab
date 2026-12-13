@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title><%= coffee.name %></title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/">Coffee Diary</a>
+        <a href="/coffees">My Collection</a>
+        <a href="/coffees/new">Add Coffee</a>
+    </nav>
+
+    <main>
+        <div class="details">
+            <h1><%= coffee.name %></h1>
+            <p>Cafe: <%= coffee.cafe %></p>
+            <p><%= coffee.description %></p>
+            <p>Price: <%= coffee.price %> BHD</p>
+            <p>Rating: <%= coffee.rating %>/5</p>
+
+            <a class="btn"
+                href="/coffees/<%= coffee._id %>/edit">
+                Edit Coffee
+            </a>
+
+            <form class="delete-form"
+                action="/coffees/<%= coffee._id %>?_method=DELETE"
+                method="POST">
+                <button class="delete-btn" type="submit">
+                    Delete Coffee
+                </button>
+            </form>
+
+            <a href="/coffees">Back to Collection</a>
+        </div>
+    </main>
+</body>
+</html>
